@@ -1,0 +1,236 @@
+body {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.737);
+  font-family: "Rethink Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-optical-sizing: auto;
+  background: linear-gradient(135deg, #000000c0, #000305);
+  
+  }
+
+/****************   Nav Section  #ba181b**********************/
+nav {
+  padding: 5px 20px;
+  background: #ba181b;
+  background-image: radial-gradient(circle at right, rgba(71, 8, 8, 0.632), transparent 30%), radial-gradient(circle at left,  rgba(71, 8, 8, 0.632), transparent 100%), radial-gradient(circle at top, rgba(255, 255, 255, 0.094), transparent 70%);
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.35);
+}
+
+nav a {
+  padding: 8px 16px; 
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.737);
+}
+
+nav a:hover {                 
+  background-color: rgba(0, 0, 0, 0.2);  /* the hover box color */
+  color: white;                           /* text color on hover */;                       /* small box around text */
+  border-radius: 100px;              
+}
+
+/***********************  Footer Section   **************************/
+footer {
+  display: flex;
+  justify-content: center;
+  background: #ba181b;
+  gap: 10px;
+  background-image: radial-gradient(circle at right, rgba(71, 8, 8, 0.632), transparent 30%), radial-gradient(circle at left,  rgba(71, 8, 8, 0.632), transparent 100%), radial-gradient(circle at top, rgba(255, 255, 255, 0.094), transparent 70%);
+  padding-top: 20px;
+  padding-bottom: 50px;
+  margin-bottom:0px;	
+}
+
+footer a{
+  text-decoration: none;
+  color:  rgba(255, 255, 255, 0.737);
+}
+
+/*********** Splash Page ************************/
+header {
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  padding-bottom: 20px;
+  margin-bottom: 0px;
+ 
+}
+
+header h1 {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  color: #bcbcbc;
+  font-size: 3.5em;
+  padding: 10px 30px;
+  box-shadow: #000305 7px 5px 15px 1px;
+  background-color: rgba(0, 0, 0, 0.208);
+  
+  margin-left: 20px;
+}
+
+header img {
+  border-radius: 100px;
+  box-shadow: 0px 0px 5px black;
+  margin: 20px;
+}
+
+.address {
+  font-size:auto;
+  margin-top:0px;
+  padding: 10px;
+  text-align: center;
+}
+
+.tagline {
+  width: 500px;
+  margin:  20px auto;
+  margin-bottom: 40px;
+  padding: 20px;
+  
+  background-color: rgba(0, 0, 0, 0.208);
+  border-radius: 30px;
+}
+
+/************* Sections ********************/
+hr {
+
+}
+
+section h3 {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  color: #f9f5f5;
+}
+
+section dl {
+  display: grid;
+}
+
+section ul {
+  list-style: none;    /* remove bullets */
+  display: flex;
+  flex-direction: column; /* stack vertically */;
+  gap: 15px;             /* space between boxes */     /* prevent stretching too far right */ /* center horizontally */
+  padding: 0;
+  width: 90%;           /* boxes scale up to max-width */
+  margin: 5px auto 20px;  /* center horizontally */
+}
+
+section li {
+  background-color: #6c757d1f;            /* box color */
+  color: white;                         /* text color */
+  padding: 15px 20px;                   /* inner spacing */
+  border-radius: 8px;                   /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* subtle shadow */
+}
+
+section a {
+  text-decoration: none;
+  color:rgba(255, 255, 255, 0.737);
+  font-weight: bold;
+  font-style: oblique;
+}
+
+section a:hover {
+  color: #ba181b;                          /* text color on hover */;                       /* small box around text */
+  
+}
+
+/**************   Projects   *****************/
+.three-col {
+  display: grid;
+  gap: 20px;
+  padding: 10px;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-bottom: 75px;
+  
+}
+
+.card img {
+  max-width: 90%;
+  width: auto;
+  height: auto;
+}
+
+.card {
+  text-align: center;
+  background-image: radial-gradient(circle at right, rgba(71, 8, 8, 0.632), transparent 30%), radial-gradient(circle at left,  rgba(71, 8, 8, 0.632), transparent 100%), radial-gradient(circle at top, rgba(255, 255, 255, 0.094), transparent 70%);
+  background-color: #ba181bcc;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.783);
+  border-radius: 10px;
+  
+}
+
+/**************   Responsiveness   *****************/
+@media (max-width: 680px) {
+    nav {
+      padding: 5px 20px;
+      background: #ba181b;
+      background-image: radial-gradient(circle at right, rgba(71, 8, 8, 0.632), transparent 30%), radial-gradient(circle at left,  rgba(71, 8, 8, 0.632), transparent 100%), radial-gradient(circle at top, rgba(255, 255, 255, 0.094), transparent 70%);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      box-shadow: 0 5px 5px rgba(0, 0, 0, 0.35);
+    }
+
+    .three-col {
+      display: grid;
+      gap: 20px;
+      padding: 10px;
+      grid-template-columns: 1fr;
+      margin-bottom: 75px;
+    }
+
+    .card img {
+      max-width: 40%;
+      width: auto;
+      height: auto;
+    }
+
+    nav a{
+      padding: 10px 10px;
+      margin: 0;
+      
+    }
+
+}
+
+/**************   Contact Page   *****************/
+.one-col {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;             /* space between boxes */     /* prevent stretching too far right */ /* center horizontally */
+  padding: 0;
+  width: 50%;           /* boxes scale up to max-width */
+  margin: 5px auto 20px;  /* center horizontally */
+}
+
+input {
+  background-color: #6c757d1f;            /* box color */
+  color: rgba(255, 255, 255, 0.737);               /* text color */
+  padding: 15px 20px;                   /* inner spacing */
+  border-radius: 8px;                   /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+}
+
+textarea {
+  background-color: #6c757d1f;            /* box color */
+  color: rgba(255, 255, 255, 0.737);                 /* text color */
+  padding: 15px 20px;                   /* inner spacing */
+  border-radius: 8px;                   /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+}
+
+button {
+  background: #ba181b;
+  background-image: radial-gradient(circle at right, rgba(71, 8, 8, 0.632), transparent 30%), radial-gradient(circle at left,  rgba(71, 8, 8, 0.632), transparent 100%), radial-gradient(circle at top, rgba(255, 255, 255, 0.094), transparent 70%);
+  color: rgba(255, 255, 255, 0.737);                     /* text color */
+  padding: 15px 20px;                   /* inner spacing */
+  border-radius: 8px;                   /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+}
