@@ -19,17 +19,18 @@
     <nav>
         <p>Benjamin Gross</p>
         <section>
-            <p><a href="contact.html">Contact Benjamin Gross</a></p>
-            
+            <a class="navlinks" href="resources\docs\Benjamin_Gross_Resume _1_21_2026.pdf" download="Benjamin_Gross_Resume.pdf">Resume</a>
+            <a class="navlinks" href="contact.html">Contact</a>
         </section>
     </nav>
     <header>
-       <img src="images/headshot.jpg" alt="Benjamin Gross headshot" width="200" height="200">
-        <h1>Benjamin Gross</h1>
+       <img src="resources/images/headshot.jpg" alt="Benjamin Gross headshot" width="200" height="200">
+        <div>
+            <h1>Benjamin Gross</h1>
+            <p class="address"> Athens GA &mdash; (973) 407-0571 &mdash; Bengross03@gmail.com</p>
+            <p class="tagline">UGA Computer Science student focused on building scalable software and data-driven tools that improve everyday life.</p>
+        </div>
     </header>
-    <p class="address"> Athens GA &mdash; (973) 407-0571 &mdash; Bengross03@gmail.com</p>
-    <p class="tagline">UGA Computer Science student focused on building scalable software and data-driven tools that improve everyday life.</p>
-    <hr>
     <section>
         <h2>Education</h2>
         <dl>
@@ -58,36 +59,36 @@
         </ul>
     </section>
     <section>
-        <h2>Leadership and Experience section</h2>
+        <h2>Experience</h2>
         <dl>
             <dt><a href="https://yunlishao.github.io/people.html">Lab Researcher</a></dt>
-            <dd>2025\u2013Present</dd>
+            <dd>2025-Present</dd>
             <dt>Server</dt>
-            <dd>2022\u20132023</dd>
+            <dd>2022-2023</dd>
         </dl>
     </section>
-    <section>
+    <section class="projects">
         <h2>Projects</h2>
         <div class="three-col">
             <div class="card">
-                <h3>Location-Based Satellite Viewer</h3>
-                <img src="images/satellite_icon.png" width="153" height="102" alt="Satellite Icon">
+                <h3>Location-Based Satellite Viewer <img src="resources/images/satellite_icon.png" width="153" height="102" alt="Satellite Icon"></h3>
+                <hr>
                 <ul>
                     <li>Developed a JavaFX application that accepted user input to retrieve satellite imagery from NASA's API and usedGeoapify to convert location data into precise latitude and longitude coordinates.</li>
                     <li>Built with Java and JavaFX</li>
                 </ul>
             </div>
             <div class="card">
-                <h3>CARLA ROS Replay Tool</h3>
-                <img src="images/digital_twin_icon.png" width="153" height="102" alt="Digital Twin Icon">
+                <h3>CARLA ROS Replay Tool  <img src="resources/images/digital_twin_icon.png" width="153" height="102" alt="Digital Twin Icon"></h3>
+                <hr>
                 <ul>
                     <li>Converted ROS messages into CARLA-compatible vehicle motion for accurate playback in simulator.</li>
                     <li>Built with Python, MATLAB, and CARLA</li>
                 </ul>
             </div>
             <div class="card">
-                <h3>Phone Plate</h3>
-                <img src="images/food_icon.png" width="153" height="102" alt="Phone Plate Icon">
+                <h3>Phone Plate <img src="resources/images/food_icon.png" width="153" height="102" alt="Phone Plate Icon"></h3>
+                <hr>
                 <ul>
                     <li>A one stop location where users can make dietary restrictions public knowledge. Restaurants or friends can look up a phone number to see if there is a dietary profile associated with it. This streamlines the process of dietary communications.</li>
                     <li>Built with python, Java, Spring Boot, Mustache, MySQL, JDBC, BCrypt, HTML, CSS, and JavaScript</li>
@@ -97,7 +98,7 @@
     </section>
     <footer>
         &copy; <a href="contact.html">Benjamin Gross</a>
-        <a href="https://www.linkedin.com/in/benjamin-gross-7853802b0/" target="_blank" rel="noopener noreferrer">
+        <a class="links" href="https://www.linkedin.com/in/benjamin-gross-7853802b0/" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-linkedin-in"></i>
         </a>
     </footer>
